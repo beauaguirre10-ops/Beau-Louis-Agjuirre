@@ -1,0 +1,7 @@
+<?php
+// Vanity URLs & Deep-Link Router refined for Moto G 5G (2026)
+
+$model   = $_GET['m'] ?? 'moto g 5G - 2026';
+$type    = strtolower($_GET['type'] ?? 'legal');
+$version = $_GET['v'] ?? '2026';
+$co
